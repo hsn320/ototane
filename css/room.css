@@ -1,0 +1,243 @@
+*{
+    box-sizing: border-box;
+}
+
+html,body{
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    font-family: "Zen Maru Gothic",sans-serif;
+    color: #FFF;
+    background-color: #274182;
+    overflow-x: hidden;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 84px;
+}
+
+/* キャラ情報・満腹ゲージ */
+.character_info{
+    width: 100%;
+    max-width: 430px;
+    padding: 16px 20px 10px;
+}
+.character_top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    padding-top: 32px;
+}
+.character_top p{
+    margin: 0;
+    font-size: 24px;
+}
+.character_profile{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+.character_profile img{
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+}
+.character_profile p{
+    margin: 0;
+    font-size: 20px;
+}
+.gauge_wrap{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 18px;
+    margin-bottom: 8px;
+    border-radius: 143px;
+    background: linear-gradient(180deg, rgba(116, 110, 196, 0.55) 0%, rgba(78, 83, 158, 0.55) 100%);
+    box-shadow: inset 0 1px 2px rgba(255,255,255,0.25);
+}
+.gauge_wrap p{
+    margin: 0;
+    font-size: 15px;
+    white-space: nowrap;
+}
+.gauge_wrap img{
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+.bar{
+    flex: 1;
+    height: 16px;
+    border-radius: 30px;
+    background-color: rgba(215, 222, 245, 0.45);
+    overflow: hidden;
+}
+.active_bar{
+    height: 100%;
+    border-radius: 30px;
+    background: linear-gradient(90deg,#F6F79B 0%, #9CF5C8 55%, #6CE5E8 100%);
+    transition: width 0.4s ease;
+}
+/* 部屋部分・吹き出し・キャラ */
+.room_area{
+    position: relative;
+    width: 100%;
+    max-width: 430px;
+    aspect-ratio: 3 / 3.4;
+    overflow: hidden;
+}
+.room_background{
+    width: 100%;
+    height: 100%;
+    display: block;
+    /* transform: translateY(40px); */
+}
+.main_character{
+    position: absolute;
+    left: 50%;
+    bottom: 24%;
+    transform: translateX(-50%);
+    object-fit: contain;
+    z-index: 2;
+}
+.speech_bubble{
+    position: absolute;
+    top: 23%;
+    left: 50%;
+    transform: translateX(-50%) scale(0.9);
+    background-color: #FFF;
+    color: #333;
+    padding: 8px 28px;
+    border-radius: 70px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    z-index: 5;
+    opacity: 0;
+    transition: opacity 0.25s ease,transform 0.25s ease;
+}
+.speech_bubble.show{
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+}
+.speech_text{
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+.food_btn{
+    margin: 0 auto;
+    width: 250px;
+    max-width: 80%;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 40px;
+    background: linear-gradient(90deg,#1E9E8A 0%, #379EE8 100%);
+    box-shadow: 0 0 22px rgba(95, 185, 255, 0.45);
+    color: #FFF;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+.food_btn img{
+    width: 24px;
+    height: 24px;
+}
+.food_btn p{
+    margin: 0;
+}
+/* 食材パネル */
+.food_panel{
+    position: fixed;
+    left: 50%;
+    bottom: 72px;
+    transform: translate(-50%,130%);
+    width: 100%;
+    max-width: 430px;
+    background-color: #1A3A5A;
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+    padding: 16px 24px 20px;
+    box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.35);
+    z-index: 15;
+    transition: transform 0.3s ease;
+}
+.food_panel.open{
+    transform: translate(-50%,0);
+}
+.close_panel_btn{
+    position: absolute;
+    top: 14px;
+    right: 18px;
+    background: none;
+    border: none;
+    color: #FFF;
+    font-size: 24px;
+    line-height: 1;
+}
+.food_list{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 6px;
+}
+.food_item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.15s ease,opacity 0.2s ease;
+}
+.food_item:active{
+    transform: scale(0.95);
+}
+.food_card{
+    position: relative;
+    width: 76px;
+    height: 76px;
+    background-color: #FFF;
+    border: 3px solid #28E050;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.food_card img{
+    width: 54px;
+    height: 54px;
+    object-fit: contain;
+}
+.food_rank{
+    position: absolute;
+    top: -24px;
+    left: -12px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #FFF;
+    -webkit-text-stroke: 3px #1EC845;
+    paint-order: stroke fill;
+}
+.food_count{
+    position: absolute;
+    bottom: 4px;
+    right: 4px;
+    width: 20px;
+    height: 20px;
+    background-color: #3E4377;
+    color: #FFF;
+    font-size: 11px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.food_name{
+    margin: 6px 0 6px;
+    font-size: 12px;
+    color: #FFF;
+    text-align: center;
+}
