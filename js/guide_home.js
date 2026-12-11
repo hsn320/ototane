@@ -99,5 +99,4 @@ nameDecisionBtn.addEventListener('click',function(event){
     document.getElementById('page6').classList.remove('active');
     document.getElementById('page7').classList.add('active');
 
-    console.log("7ページ目に切り替えたよ!");
 });

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru&family=Klee+One&family=Zen+Maru+Gothic&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/ress.css">
+    <link rel="stylesheet" href="css/room.css">
+    <link rel="stylesheet" href="css/index.css">
+    <title>家画面</title>
+</head>
+<body>
+    <div class="character_info">
+        <div class="character_top">
+            <div class="character_profile">
+                <img src="./img/my_icon.svg" alt="マイアイコン">
+                <p>もぐすけ</p>
+            </div>
+            <p>Day 1</p>
+        </div>
+
+        <div class="gauge_wrap">
+            <p>おなか</p>
+            <img src="./img/cutlery.svg" alt="カトラリーアイコン">
+            <div class="bar">
+                <div class="active_bar" style="width: 20%;"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="room_area">
+        <img src="./img/room_background.png" alt="部屋画面背景" class="room_background">
+        <div class="speech_bubble" id="speech_bubble">
+            <p class="speech_text">おいしい！</p>
+        </div>
+        <img src="./img/main_character.png" alt="メインキャラクター" class="main_character">
+    </div>
+
+    <button class="food_btn">
+        <img src="./img/cutlery.svg" alt="カトラリーアイコン">
+        <p class="open_food_btn" id="open_food_btn">ご飯をあげる</p>
+    </button>
+
+    <!-- ナビゲーション -->
+        <div class="nav">
+            <div class="navLink navActive">
+                <a href="#">
+                    <img src="img/home.svg" alt="">
+                    <p>いえ</p>
+                </a>
+            </div>
+            <div class="navLink">
+                <a href="#">
+                    <img src="img/gatya.svg" alt="">
+                    <p>ガチャ</p>
+                </a>
+            </div>
+            <div class="navLink">
+                <a href="index.html">
+                    <img src="img/farm.svg" alt="">
+                    <p>畑</p>
+                </a>
+            </div>
+            <div class="navLink">
+                <a href="">
+                    <img src="img/shop.svg" alt="">
+                    <p>ショップ</p>
+                </a>
+            </div>
+            <div class="navLink">
+                <a href="">
+                    <img src="img/exchange.svg" alt="">
+                    <p>交換所</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="food_panel" id="food_panel">
+            <button class="close_panel_btn" id="close_panel_btn" aria-label="閉じる">×</button>
+            <div class="food_list">
+                <div class="food_item">
+                    <div class="food_card">
+                        <span class="food_rank">A</span>
+                        <img src="./img/potato.png" alt="ジャガイモ">
+                        <span class="food_count" id="potato_count">2</span>
+                    </div>
+                    <p class="food_name">ジャガイモ</p>
+                </div>
+                <div class="food_item">
+                    <div class="food_card">
+                        <span class="food_rank">A</span>
+                        <img src="./img/tomato.png" alt="トマト">
+                        <span class="food_count" id="tomato_count">2</span>
+                    </div>
+                    <p class="food_name">トマト</p>
+                </div>
+            </div>
+        </div>
+
+        <script src="js/room.js"></script>
+</body>
+</html>
