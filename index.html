@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,6 +12,7 @@
     <!-- 各ファイル -->
     <link rel="stylesheet" href="css/ress.css">
     <link rel="stylesheet" href="css/index.css">
+    <script href="js/index.js"></script>
 
     <title>farm</title>
 </head>
@@ -69,14 +70,15 @@
                 </div>
             </div>
 
+
             <!-- ボタン各種 -->
             <div class="btnWrap">
-                <div class="btn seed">
-                    <a href="#">
+                <a class="btn seed" id="seedBtn">
+                    <!-- <a href="#"> -->
                         <img src="img/seed.svg" alt="" class="seed">
                         <p>種まき</p>
-                    </a>
-                </div>
+                    <!-- </a> -->
+                </a>
                 <div class="btn water">
                     <a href="#">
                         <img src="img/water.svg" alt="" class="water">
@@ -88,6 +90,19 @@
                         <img src="img/music.svg" alt="" class="music">
                         <p>音楽</p>
                     </a>
+                </div>
+            </div>
+
+
+            <!-- タネ選択 -->
+            <div id="seedSelect" style="display: none;">
+                <div class="plantActive">
+                    <button type="button" aria-label="タネ選択じゃがいも">
+                        <img src="img/jagaSeed.png" alt="">
+                    </button>
+                    <button type="button" aria-label="タネ選択とまと">
+                        <img src="img/tomatoSeed.png" alt="">
+                    </button>
                 </div>
             </div>
 
