@@ -3,9 +3,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru&family=Klee+One&family=Zen+Maru+Gothic&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/ress.css">
+    <link rel="stylesheet" href="./css/gacha.css">
+    <link rel="stylesheet" href="./css/index.css">
     <title>ガチャ画面</title>
 </head>
 <body>
-    
+    <main class="gacha_page">
+        <!-- 背景 -->
+        <img src="./img/gachahome_background.png" alt="ガチャホーム背景画像" class="gacha_background">
+        <h1>おとたねガチャ</h1>
+        <div class="gacha_coin">
+            <img src="./img/coin_icon.png" alt="コインアイコン">
+            <span>200</span>
+        </div>
+
+        <!-- ガチャマシン -->
+        <div class="gacha_machine">
+            <img src="./img/gacha.png" alt="ガチャマシーン">
+        </div>
+        <img src="./img/guide_character.png" alt="ガイドキャラクター" class="guide_character">
+        <img src="./img/main_character.png" alt="メインキャラクター" class="main_character">
+
+        <button class="rate_btn">
+            <span class="question_btn">?</span>
+            提供割合
+        </button>
+        <div class="gacha_btns">
+            <button class="gacha_btn single">
+                <span>1回引く</span>
+                <small><img src="./img/coin_icon.png" alt="コインアイコン">
+                        100
+                </small>
+            </button>
+            <button class="gacha_btn five">
+                <span>5回引く</span>
+                <small><img src="./img/coin_icon.png" alt="コインアイコン">
+                        400
+                </small>
+            </button>
+        </div>
+
+        <!-- ナビゲーション -->
+        <div class="nav">
+            <div class="navLink">
+                <a href="#">
+                    <img src="img/home.svg" alt="">
+                    <p>いえ</p>
+                </a>
+            </div>
+            <div class="navLink navActive">
+                <a href="#">
+                    <img src="img/gatya.svg" alt="">
+                    <p>ガチャ</p>
+                </a>
+            </div>
+            <div class="navLink">
+                <a href="index.html">
+                    <img src="img/farm.svg" alt="">
+                    <p>畑</p>
+                </a>
+            </div>
+            <div class="navLink">
+                <a href="">
+                    <img src="img/shop.svg" alt="">
+                    <p>ショップ</p>
+                </a>
+            </div>
+            <div class="navLink">
+                <a href="">
+                    <img src="img/exchange.svg" alt="">
+                    <p>交換所</p>
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+
+    <script src="./js/gacha.js"></script>
 </body>
 </html>

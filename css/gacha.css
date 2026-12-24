@@ -1,0 +1,176 @@
+body{
+    font-family: "Zen Maru Gothic",sans-serif;
+    color: #FFF;
+}
+
+.gacha_page{
+    width: 100%;
+    max-width: 430px;
+    min-height: 100vh;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+/* 背景 */
+.gacha_background{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+h1{
+    position: absolute;
+    z-index: 2;
+    top: 12.5%;
+    left: 52%;
+    transform: translateX(-50%);
+    width: 90%;
+    text-align: center;
+    font-size: 30px;
+    text-shadow: 0 2px 5px rgba(155, 217, 255, 0.5);
+}
+.gacha_coin{
+    position: absolute;
+    z-index: 3;
+    top: 5%;
+    right: 6%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100px;
+    padding: 8px 16px;
+    border-radius: 30px;
+    background-color: #FFF;
+    color: #555;
+    font-size: 20px;
+}
+.gacha_coin img{
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+/* ガチャマシーン */
+.gacha_machine{
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    margin: 30px auto 0;
+    transform: translateY(160px);
+}
+.gacha_machine img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.guide_character{
+    position: absolute;
+    z-index: 2;
+    width: 22%;
+    height: auto;
+    left: 8%;
+    top: 50%;
+}
+.main_character{
+    position: absolute;
+    z-index: 2;
+    width: 22%;
+    height: auto;
+    right: 4%;
+    top: 54%;
+}
+
+/* 提供割合ボタン */
+.rate_btn {
+    position: absolute;
+    z-index: 3;
+    top: 67%;
+    right: 7%;
+    /* width: 100px;
+    height: auto; */
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border: none;
+    border-radius: 40px;
+    background: #6a6b71;
+    box-shadow: 0 4px 4px 0 rgba(254, 254, 254, 0.25) inset;
+    color: #fff;
+    font-size: 13px;
+    text-align: center;
+}
+.question_btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #fff;
+    color: #777;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* ガチャボタンの配置 */
+.gacha_btns {
+    position: absolute;
+    z-index: 3;
+    top: 74%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    width: 86%;
+}
+/* ガチャボタン共通 */
+.gacha_btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 50%;
+    padding: 8px 8px;
+    border-radius: 50px;
+    color: #fff;
+    font-size: 20px;
+    box-shadow: 0 0 20px 0 #FEFEFE inset, 0 4px 7.3px 0 rgba(0, 0, 0, 0.25);
+}
+
+/* 1回引く */
+.gacha_btn.single {
+    background: linear-gradient(#a8eaff, #63b9e5);
+}
+
+/* 5回引く */
+.gacha_btn.five {
+    background: linear-gradient(#ffe78a, #f4bd38);
+}
+
+/* ボタン内のコインと金額 */
+.gacha_btn small {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 110px;
+    max-width: 125px;
+    padding: 2px 8px;
+    border-radius: 20px;
+    background: #fff;
+    color: #555;
+    font-size: 16px;
+}
+
+.gacha_btn small img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
